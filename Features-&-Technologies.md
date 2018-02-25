@@ -1,7 +1,7 @@
-# Features
+### Features
  Create, read, update, delete notes
 
-# Technologies
+### Technologies
 * PHP
 * MySQL
 * HTML/CSS
