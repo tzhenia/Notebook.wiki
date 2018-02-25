@@ -1,1 +1,8 @@
-Welcome to the Notebook wiki!
+# Features
+ Create, read, update, delete notes
+
+# Technologies
+* PHP
+* MySQL
+* HTML/CSS
+* Bootstrap
