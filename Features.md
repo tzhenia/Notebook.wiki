@@ -1,2 +1,1 @@
-### Features
- Create, read, update, delete notes
+Create, read, update, delete notes
